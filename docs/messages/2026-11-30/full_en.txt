@@ -1,0 +1,22 @@
+<b>Morning Market Brief</b> · Trading day 2026-11-30
+<pre>S&P 500           7,344.73   +0.65%
+Nasdaq           24,479.21   +1.45%
+Dow              50,823.73   +0.10%
+Russell 2000      2,751.26   +0.03%
+Europe               85.46   -0.52%
+Japan                89.93   +0.97%
+China                47.75   -0.50%
+Emerging markets     59.76   +2.86%
+2-year                4.74    +5 bp
+10-year               4.93    -1 bp
+10y minus 2y          0.19    -6 bp
+High yield sprea      3.68    -9 bp
+VIX                  21.96   -7.77%
+Dollar index        104.38   +0.35%
+WTI oil              82.89   -0.23%
+Gold              3,628.20   -0.31%</pre>
+Breadth: 0 at 52 week lows, 5 at 52 week highs
+<b>Today</b>: 10 fast movers (BE +18.03%, LULU -6.43%) · 0 slow mover alerts · 0 earnings filers, 12 8-K filings
+<b>Deep dive</b>: Linde plc — Tuesday: how the company makes money (10-K Item 1)
+<b>Predictions</b>: 1 open, 0 scored
+<a href="https://batyrkhan9.github.io/morning-market-brief/en/">Open the brief</a>
