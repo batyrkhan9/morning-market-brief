@@ -1,0 +1,23 @@
+<b>Morning Market Brief</b> · Trading day 2026-12-01
+⚠️ unofficial: Unofficial prices: the official close was not published in time, so today's prices come from the last intraday bar.
+<pre>S&P 500           7,404.20   +0.81%
+Nasdaq           24,800.05   +1.31%
+Dow              50,935.33   +0.22%
+Russell 2000      2,766.06   +0.54%
+Europe               85.67   +0.24%
+Japan                90.90   +1.08%
+China                47.72   -0.05%
+Emerging markets     60.42   +1.10%
+2-year                4.74    +5 bp
+10-year               4.93    -1 bp
+10y minus 2y          0.19    -6 bp
+High yield sprea      3.60    -8 bp
+VIX                  19.26  -12.30%
+Dollar index        104.74   +0.33%
+WTI oil              86.55   +5.04%
+Gold              3,603.70   -1.69%</pre>
+Breadth: 0 at 52 week lows, 7 at 52 week highs
+<b>Today</b>: 10 fast movers (BE +18.06%, CAH -5.41%) · 3 slow mover alerts (LYV, NDSN, GNRC) · 1 earnings filers, 15 8-K filings
+<b>Deep dive</b>: Linde plc — Wednesday: the numbers, 10 fiscal years
+<b>Predictions</b>: 1 open, 0 scored
+<a href="https://batyrkhan9.github.io/morning-market-brief/en/">Open the brief</a>
