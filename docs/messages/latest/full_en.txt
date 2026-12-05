@@ -1,23 +1,23 @@
-<b>Morning Market Brief</b> · Trading day 2026-12-03
+<b>Morning Market Brief</b> · Trading day 2026-12-04
 ⚠️ unofficial: Unofficial prices: the official close was not published in time, so today's prices come from the last intraday bar.
-<pre>S&P 500           7,405.98   +0.06%
-Nasdaq           24,773.02   +0.34%
-Dow              51,156.87   -0.20%
-Russell 2000      2,778.70   -0.09%
-Europe               86.40   -0.13%
-Japan                91.85   +0.69%
-China                47.08   -1.27%
-Emerging markets     60.53   +0.95%
+<pre>S&P 500           7,297.07   -1.47%
+Nasdaq           24,186.78   -2.37%
+Dow              50,760.79   -0.77%
+Russell 2000      2,772.91   -0.21%
+Europe               86.25   -0.21%
+Japan                90.76   -1.21%
+China                46.58   -1.04%
+Emerging markets     59.13   -2.35%
 2-year                4.86    +0 bp
 10-year               5.08    +1 bp
 10y minus 2y          0.22    +1 bp
-High yield sprea      3.48    -3 bp
-VIX                  18.46   +0.44%
-Dollar index        105.08   +0.23%
-WTI oil              84.07   -3.36%
-Gold              3,748.30   +1.87%</pre>
-Breadth: 3 at 52 week lows, 15 at 52 week highs
-<b>Today</b>: 10 fast movers (BIIB +18.66%, DXCM -15.92%) · 4 slow mover alerts (PANW, HRL, CIEN, TSCO) · 5 earnings filers, 16 8-K filings
-<b>Deep dive</b>: Linde plc — Friday: latest earnings press release
+High yield sprea      3.48    +0 bp
+VIX                  21.67  +17.39%
+Dollar index        104.90   -0.13%
+WTI oil              83.15   -1.43%
+Gold              3,783.30   +0.33%</pre>
+Breadth: 2 at 52 week lows, 28 at 52 week highs
+<b>Today</b>: 10 fast movers (FTNT +8.31%, COHR -9.53%) · 3 slow mover alerts (WELL, YUM, GEN) · 3 earnings filers, 19 8-K filings
+<b>Deep dive</b>: Linde plc — Saturday: risk factors (10-K Item 1A)
 <b>Predictions</b>: 1 open, 0 scored
 <a href="https://batyrkhan9.github.io/morning-market-brief/en/">Open the brief</a>
