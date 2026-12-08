@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T22:31:16+00:00",
+ "fetched_at": "2026-12-08T22:31:45+00:00",
  "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
  "rows": [
   {
@@ -43,12 +43,6 @@
    "name": "Advanced Micro Devices",
    "sector": "Information Technology",
    "cik": "0000002488"
-  },
-  {
-   "ticker": "AES",
-   "name": "AES Corporation",
-   "sector": "Utilities",
-   "cik": "0000874761"
   },
   {
    "ticker": "AFL",
@@ -373,12 +367,6 @@
    "name": "Best Buy",
    "sector": "Consumer Discretionary",
    "cik": "0000764478"
-  },
-  {
-   "ticker": "TECH",
-   "name": "Bio-Techne",
-   "sector": "Health Care",
-   "cik": "0000842023"
   },
   {
    "ticker": "BIIB",
@@ -2367,6 +2355,12 @@
    "cik": "0001783879"
   },
   {
+   "ticker": "RKT",
+   "name": "Rocket Companies",
+   "sector": "Financials",
+   "cik": "0001805284"
+  },
+  {
    "ticker": "ROK",
    "name": "Rockwell Automation",
    "sector": "Industrials",
@@ -2449,6 +2443,12 @@
    "name": "ServiceNow",
    "sector": "Information Technology",
    "cik": "0001373715"
+  },
+  {
+   "ticker": "SN",
+   "name": "SharkNinja",
+   "sector": "Consumer Discretionary",
+   "cik": "0001957132"
   },
   {
    "ticker": "SHW",
