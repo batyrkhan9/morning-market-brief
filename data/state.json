@@ -207,12 +207,16 @@
     "2026-12-04": {
       "at": "2026-12-05 11:32 UTC",
       "official": false
+    },
+    "2026-12-07": {
+      "at": "2026-12-08 02:31 UTC",
+      "official": false
     }
   },
   "languages": {
     "owner": "en"
   },
-  "latest_edition": "2026-12-04",
+  "latest_edition": "2026-12-07",
   "seeded": {
     "from": "2026-03-27",
     "on": "2026-09-23"
@@ -842,17 +846,15 @@
     },
     "BAC": {
       "count": 1,
-      "date": "2026-06-22",
-      "direction": "up",
-      "first_date": "2026-06-22",
-      "first_price": 57.369998931884766,
-      "price": 57.369998931884766,
+      "date": "2026-12-07",
+      "direction": "down",
+      "first_date": "2026-12-07",
+      "first_price": 46.540000915527344,
+      "price": 46.540000915527344,
       "rules": [
-        "52w_high",
-        "3y_high",
-        "5y_high"
+        "52w_low"
       ],
-      "severity": 3
+      "severity": 1
     },
     "BALL": {
       "count": 1,
@@ -1643,16 +1645,15 @@
     },
     "CRM": {
       "count": 1,
-      "date": "2026-04-08",
+      "date": "2026-12-07",
       "direction": "down",
-      "first_date": "2026-04-08",
-      "first_price": 176.3699951171875,
-      "price": 176.3699951171875,
+      "first_date": "2026-12-07",
+      "first_price": 180.2100067138672,
+      "price": 180.2100067138672,
       "rules": [
-        "52w_low",
-        "3y_low"
+        "1y_below_30"
       ],
-      "severity": 2
+      "severity": 1
     },
     "CRWD": {
       "count": 3,
@@ -4384,12 +4385,12 @@
       "severity": 1
     },
     "NOW": {
-      "count": 3,
-      "date": "2026-07-22",
+      "count": 4,
+      "date": "2026-12-07",
       "direction": "down",
       "first_date": "2026-03-27",
       "first_price": 99.41000366210938,
-      "price": 95.45999908447266,
+      "price": 83.48999786376953,
       "rules": [
         "1y_below_50"
       ],
