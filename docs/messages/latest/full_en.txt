@@ -1,5 +1,4 @@
 <b>Morning Market Brief</b> · Trading day 2026-12-08
-⚠️ unofficial: Unofficial prices: the official close was not published in time, so today's prices come from the last intraday bar.
 <pre>S&P 500           7,257.08   +0.48%
 Nasdaq           24,026.11   +0.84%
 Dow              50,738.80   +0.63%
@@ -11,13 +10,13 @@ Emerging markets     58.42   +0.67%
 2-year                4.83    +4 bp
 10-year               5.01    +0 bp
 10y minus 2y          0.18    -4 bp
-High yield sprea      3.63    +8 bp
+High yield sprea      3.60    -3 bp
 VIX                  21.83   -6.15%
-Dollar index        104.73   +0.08%
-WTI oil              82.47   +1.08%
-Gold              3,771.60   -0.35%</pre>
+Dollar index        104.74   +0.10%
+WTI oil              82.29   +0.86%
+Gold              3,797.10   +0.32%</pre>
 Breadth: 6 at 52 week lows, 18 at 52 week highs
-<b>Today</b>: 10 fast movers (CHTR +11.48%, AZO -6.74%) · 2 slow mover alerts (V, TROW) · 1 earnings filers, 30 8-K filings
+<b>Today</b>: 10 fast movers (CHTR +11.48%, AZO -6.74%) · 0 slow mover alerts · 1 earnings filers, 30 8-K filings
 <b>Deep dive</b>: Apple Inc. — Wednesday: the numbers, 10 fiscal years
 <b>Predictions</b>: 1 open, 0 scored
 <a href="https://batyrkhan9.github.io/morning-market-brief/en/">Open the brief</a>
