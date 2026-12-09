@@ -1,22 +1,23 @@
-<b>Morning Market Brief</b> · Trading day 2026-12-07
-<pre>S&P 500           7,222.54   -1.02%
-Nasdaq           23,826.04   -1.49%
-Dow              50,420.61   -0.67%
-Russell 2000      2,725.26   -1.72%
-Europe               86.86   +0.71%
-Japan                89.51   -1.38%
-China                46.99   +0.88%
-Emerging markets     58.03   -1.86%
-2-year                4.79    +0 bp
+<b>Morning Market Brief</b> · Trading day 2026-12-08
+⚠️ unofficial: Unofficial prices: the official close was not published in time, so today's prices come from the last intraday bar.
+<pre>S&P 500           7,257.08   +0.48%
+Nasdaq           24,026.11   +0.84%
+Dow              50,738.80   +0.63%
+Russell 2000      2,716.49   -0.32%
+Europe               86.77   -0.10%
+Japan                89.65   +0.16%
+China                47.26   +0.57%
+Emerging markets     58.42   +0.67%
+2-year                4.83    +4 bp
 10-year               5.01    +0 bp
-10y minus 2y          0.22    +0 bp
-High yield sprea      3.55    +7 bp
-VIX                  23.26   +7.34%
-Dollar index        104.64   -0.25%
-WTI oil              81.59   -1.88%
-Gold              3,784.80   +0.04%</pre>
-Breadth: 6 at 52 week lows, 15 at 52 week highs
-<b>Today</b>: 10 fast movers (COIN +7.92%, SNDK -11.35%) · 0 slow mover alerts · 0 earnings filers, 23 8-K filings
-<b>Deep dive</b>: Apple Inc. — Tuesday: how the company makes money (10-K Item 1)
+10y minus 2y          0.18    -4 bp
+High yield sprea      3.63    +8 bp
+VIX                  21.83   -6.15%
+Dollar index        104.73   +0.08%
+WTI oil              82.47   +1.08%
+Gold              3,771.60   -0.35%</pre>
+Breadth: 6 at 52 week lows, 18 at 52 week highs
+<b>Today</b>: 10 fast movers (CHTR +11.48%, AZO -6.74%) · 2 slow mover alerts (V, TROW) · 1 earnings filers, 30 8-K filings
+<b>Deep dive</b>: Apple Inc. — Wednesday: the numbers, 10 fiscal years
 <b>Predictions</b>: 1 open, 0 scored
 <a href="https://batyrkhan9.github.io/morning-market-brief/en/">Open the brief</a>
