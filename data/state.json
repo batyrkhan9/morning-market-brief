@@ -215,12 +215,16 @@
     "2026-12-08": {
       "at": "2026-12-09 15:59 UTC",
       "official": true
+    },
+    "2026-12-09": {
+      "at": "2026-12-10 02:31 UTC",
+      "official": false
     }
   },
   "languages": {
     "owner": "en"
   },
-  "latest_edition": "2026-12-08",
+  "latest_edition": "2026-12-09",
   "seeded": {
     "from": "2026-03-27",
     "on": "2026-09-23"
@@ -1503,6 +1507,18 @@
       ],
       "severity": 1
     },
+    "COF": {
+      "count": 1,
+      "date": "2026-12-09",
+      "direction": "down",
+      "first_date": "2026-12-09",
+      "first_price": 173.66000366210938,
+      "price": 173.66000366210938,
+      "rules": [
+        "52w_low"
+      ],
+      "severity": 1
+    },
     "COHR": {
       "count": 3,
       "date": "2026-08-12",
@@ -1674,18 +1690,16 @@
       "severity": 3
     },
     "CSCO": {
-      "count": 3,
-      "date": "2026-05-22",
+      "count": 1,
+      "date": "2026-12-09",
       "direction": "up",
-      "first_date": "2026-04-08",
-      "first_price": 83.69999694824219,
-      "price": 120.41000366210938,
+      "first_date": "2026-12-09",
+      "first_price": 120.56999969482422,
+      "price": 120.56999969482422,
       "rules": [
-        "52w_high",
-        "3y_high",
-        "5y_high"
+        "1y_above_50"
       ],
-      "severity": 3
+      "severity": 1
     },
     "CSGP": {
       "count": 3,
