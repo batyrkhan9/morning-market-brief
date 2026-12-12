@@ -1,0 +1,22 @@
+<b>Morning Market Brief</b> · Trading day 2026-12-11
+<pre>S&P 500           7,066.17   +0.28%
+Nasdaq           23,587.96   +1.09%
+Dow              48,993.88   -0.31%
+Russell 2000      2,646.16   -0.26%
+Europe               84.14   -0.04%
+Japan                87.23   +0.14%
+China                47.42   +1.63%
+Emerging markets     57.30   +0.53%
+2-year                4.74    -4 bp
+10-year               4.88    -5 bp
+10y minus 2y          0.14    -1 bp
+High yield sprea      3.76   +11 bp
+VIX                  23.25  -11.36%
+Dollar index        105.51   -0.15%
+WTI oil              77.20   -5.75%
+Gold              3,743.70   -0.06%</pre>
+Breadth: 16 at 52 week lows, 1 at 52 week highs
+<b>Today</b>: 10 fast movers (UAL +10.81%, DELL -8.85%) · 3 slow mover alerts (TXN, CFG, RF) · 1 earnings filers, 23 8-K filings
+<b>Deep dive</b>: Apple Inc. — Saturday: risk factors (10-K Item 1A)
+<b>Predictions</b>: 1 open, 0 scored
+<a href="https://batyrkhan9.github.io/morning-market-brief/en/">Open the brief</a>

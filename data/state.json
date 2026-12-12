@@ -223,12 +223,16 @@
     "2026-12-10": {
       "at": "2026-12-11 19:02 UTC",
       "official": true
+    },
+    "2026-12-11": {
+      "at": "2026-12-12 17:46 UTC",
+      "official": true
     }
   },
   "languages": {
     "owner": "en"
   },
-  "latest_edition": "2026-12-10",
+  "latest_edition": "2026-12-11",
   "seeded": {
     "from": "2026-03-27",
     "on": "2026-09-23"
@@ -1306,18 +1310,16 @@
       "severity": 3
     },
     "CFG": {
-      "count": 2,
-      "date": "2026-06-23",
-      "direction": "up",
-      "first_date": "2026-04-06",
-      "first_price": 61.40999984741211,
-      "price": 68.98999786376953,
+      "count": 1,
+      "date": "2026-12-11",
+      "direction": "down",
+      "first_date": "2026-12-11",
+      "first_price": 54.75,
+      "price": 54.75,
       "rules": [
-        "52w_high",
-        "3y_high",
-        "5y_high"
+        "52w_low"
       ],
-      "severity": 3
+      "severity": 1
     },
     "CHD": {
       "count": 2,
@@ -5129,17 +5131,15 @@
     },
     "RF": {
       "count": 1,
-      "date": "2026-07-10",
-      "direction": "up",
-      "first_date": "2026-07-10",
-      "first_price": 31.020000457763672,
-      "price": 31.020000457763672,
+      "date": "2026-12-11",
+      "direction": "down",
+      "first_date": "2026-12-11",
+      "first_price": 24.399999618530273,
+      "price": 24.399999618530273,
       "rules": [
-        "52w_high",
-        "3y_high",
-        "5y_high"
+        "52w_low"
       ],
-      "severity": 3
+      "severity": 1
     },
     "RJF": {
       "count": 1,
@@ -5878,18 +5878,16 @@
       "severity": 1
     },
     "TXN": {
-      "count": 3,
-      "date": "2026-05-06",
+      "count": 1,
+      "date": "2026-12-11",
       "direction": "up",
-      "first_date": "2026-04-16",
-      "first_price": 223.10000610351562,
-      "price": 289.44000244140625,
+      "first_date": "2026-12-11",
+      "first_price": 275.8500061035156,
+      "price": 275.8500061035156,
       "rules": [
-        "52w_high",
-        "3y_high",
-        "5y_high"
+        "1y_above_50"
       ],
-      "severity": 3
+      "severity": 1
     },
     "TXT": {
       "count": 1,
