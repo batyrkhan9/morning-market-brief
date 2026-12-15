@@ -304,3 +304,8 @@ queue:
 - TXN
 - CFG
 - RF
+- LEN
+- GS
+- CRH
+- HAL
+- SNA
