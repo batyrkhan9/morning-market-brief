@@ -1,0 +1,23 @@
+<b>Morning Market Brief</b> · Trading day 2026-12-15
+⚠️ unofficial: Unofficial prices: the official close was not published in time, so today's prices come from the last intraday bar.
+<pre>S&P 500           6,893.46   -1.30%
+Nasdaq           23,106.43   -0.87%
+Dow              47,713.51   -1.62%
+Russell 2000      2,585.55   -1.34%
+Europe               82.54   -1.02%
+Japan                85.00   -1.57%
+China                45.89   -1.99%
+Emerging markets     54.80   -2.94%
+2-year                4.67    -5 bp
+10-year               4.84    -2 bp
+10y minus 2y          0.17    +3 bp
+High yield sprea      3.85    +5 bp
+VIX                  25.40   +3.21%
+Dollar index        105.93   +0.01%
+WTI oil              76.26   -1.63%
+Gold              3,693.70   +0.11%</pre>
+Breadth: 34 at 52 week lows, 0 at 52 week highs
+<b>Today</b>: 10 fast movers (ORCL +9.90%, AZO -5.78%) · 10 slow mover alerts (PFE, SWK, LULU, DECK, WFC) · 1 earnings filers, 24 8-K filings
+<b>Deep dive</b>: Comcast — Wednesday: the numbers, 10 fiscal years
+<b>Predictions</b>: 1 open, 0 scored
+<a href="https://batyrkhan9.github.io/morning-market-brief/en/">Open the brief</a>

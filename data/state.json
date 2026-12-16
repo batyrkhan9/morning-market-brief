@@ -231,12 +231,16 @@
     "2026-12-14": {
       "at": "2026-12-15 02:31 UTC",
       "official": false
+    },
+    "2026-12-15": {
+      "at": "2026-12-16 02:31 UTC",
+      "official": false
     }
   },
   "languages": {
     "owner": "en"
   },
-  "latest_edition": "2026-12-14",
+  "latest_edition": "2026-12-15",
   "seeded": {
     "from": "2026-03-27",
     "on": "2026-09-23"
@@ -840,6 +844,18 @@
       ],
       "severity": 1
     },
+    "AXP": {
+      "count": 1,
+      "date": "2026-12-15",
+      "direction": "down",
+      "first_date": "2026-12-15",
+      "first_price": 289.6000061035156,
+      "price": 289.6000061035156,
+      "rules": [
+        "52w_low"
+      ],
+      "severity": 1
+    },
     "AZO": {
       "count": 2,
       "date": "2026-08-27",
@@ -1000,18 +1016,16 @@
       "severity": 1
     },
     "BKR": {
-      "count": 2,
-      "date": "2026-04-24",
-      "direction": "up",
-      "first_date": "2026-04-06",
-      "first_price": 60.70000076293945,
-      "price": 68.94000244140625,
+      "count": 1,
+      "date": "2026-12-15",
+      "direction": "down",
+      "first_date": "2026-12-15",
+      "first_price": 43.61000061035156,
+      "price": 43.61000061035156,
       "rules": [
-        "52w_high",
-        "3y_high",
-        "5y_high"
+        "52w_low"
       ],
-      "severity": 3
+      "severity": 1
     },
     "BLK": {
       "count": 1,
@@ -1129,18 +1143,16 @@
       "severity": 3
     },
     "C": {
-      "count": 3,
-      "date": "2026-04-09",
-      "direction": "up",
-      "first_date": "2026-03-30",
-      "first_price": 107.2699966430664,
-      "price": 124.91999816894531,
+      "count": 1,
+      "date": "2026-12-15",
+      "direction": "down",
+      "first_date": "2026-12-15",
+      "first_price": 104.30999755859375,
+      "price": 104.30999755859375,
       "rules": [
-        "52w_high",
-        "3y_high",
-        "5y_high"
+        "52w_low"
       ],
-      "severity": 3
+      "severity": 1
     },
     "CAH": {
       "count": 2,
@@ -1905,12 +1917,12 @@
       "severity": 3
     },
     "DECK": {
-      "count": 2,
-      "date": "2026-09-15",
+      "count": 3,
+      "date": "2026-12-15",
       "direction": "down",
       "first_date": "2026-09-02",
       "first_price": 83.76000213623047,
-      "price": 77.51000213623047,
+      "price": 73.0,
       "rules": [
         "52w_low",
         "3y_low"
@@ -3390,17 +3402,15 @@
     },
     "IT": {
       "count": 1,
-      "date": "2026-04-10",
+      "date": "2026-12-15",
       "direction": "down",
-      "first_date": "2026-04-10",
-      "first_price": 143.72000122070312,
-      "price": 143.72000122070312,
+      "first_date": "2026-12-15",
+      "first_price": 169.0,
+      "price": 169.0,
       "rules": [
-        "52w_low",
-        "3y_low",
-        "5y_low"
+        "1y_below_30"
       ],
-      "severity": 3
+      "severity": 1
     },
     "IVZ": {
       "count": 3,
@@ -3818,17 +3828,16 @@
       "severity": 3
     },
     "LULU": {
-      "count": 3,
-      "date": "2026-09-04",
+      "count": 4,
+      "date": "2026-12-15",
       "direction": "down",
       "first_date": "2026-04-14",
       "first_price": 160.60000610351562,
-      "price": 100.61000061035156,
+      "price": 90.4800033569336,
       "rules": [
         "52w_low",
         "3y_low",
-        "5y_low",
-        "1y_below_50"
+        "5y_low"
       ],
       "severity": 3
     },
@@ -4772,16 +4781,16 @@
       "severity": 3
     },
     "PFE": {
-      "count": 2,
-      "date": "2026-08-25",
-      "direction": "up",
-      "first_date": "2026-03-30",
-      "first_price": 27.770000457763672,
-      "price": 28.56999969482422,
+      "count": 1,
+      "date": "2026-12-15",
+      "direction": "down",
+      "first_date": "2026-12-15",
+      "first_price": 26.594999313354492,
+      "price": 26.594999313354492,
       "rules": [
-        "52w_high"
+        "5y_below_50"
       ],
-      "severity": 1
+      "severity": 3
     },
     "PFG": {
       "count": 2,
@@ -5530,17 +5539,16 @@
       "severity": 3
     },
     "SWK": {
-      "count": 2,
-      "date": "2026-11-04",
-      "direction": "up",
-      "first_date": "2026-10-30",
-      "first_price": 103.44000244140625,
-      "price": 118.33000183105469,
+      "count": 1,
+      "date": "2026-12-15",
+      "direction": "down",
+      "first_date": "2026-12-15",
+      "first_price": 95.36000061035156,
+      "price": 95.36000061035156,
       "rules": [
-        "52w_high",
-        "3y_high"
+        "5y_below_50"
       ],
-      "severity": 2
+      "severity": 3
     },
     "SWKS": {
       "count": 1,
@@ -6031,16 +6039,16 @@
       "severity": 3
     },
     "USB": {
-      "count": 3,
-      "date": "2026-07-16",
-      "direction": "up",
-      "first_date": "2026-04-08",
-      "first_price": 55.36000061035156,
-      "price": 64.01000213623047,
+      "count": 1,
+      "date": "2026-12-15",
+      "direction": "down",
+      "first_date": "2026-12-15",
+      "first_price": 50.505001068115234,
+      "price": 50.505001068115234,
       "rules": [
-        "5y_high"
+        "52w_low"
       ],
-      "severity": 3
+      "severity": 1
     },
     "V": {
       "count": 3,
@@ -6333,6 +6341,18 @@
         "5y_high"
       ],
       "severity": 3
+    },
+    "WFC": {
+      "count": 1,
+      "date": "2026-12-15",
+      "direction": "down",
+      "first_date": "2026-12-15",
+      "first_price": 73.2300033569336,
+      "price": 73.2300033569336,
+      "rules": [
+        "52w_low"
+      ],
+      "severity": 1
     },
     "WM": {
       "count": 1,
