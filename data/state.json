@@ -239,12 +239,16 @@
     "2026-12-16": {
       "at": "2026-12-17 02:31 UTC",
       "official": true
+    },
+    "2026-12-17": {
+      "at": "2026-12-18 02:32 UTC",
+      "official": false
     }
   },
   "languages": {
     "owner": "en"
   },
-  "latest_edition": "2026-12-16",
+  "latest_edition": "2026-12-17",
   "seeded": {
     "from": "2026-03-27",
     "on": "2026-09-23"
@@ -655,12 +659,12 @@
       "severity": 3
     },
     "ANET": {
-      "count": 4,
-      "date": "2026-08-04",
+      "count": 5,
+      "date": "2026-12-17",
       "direction": "up",
       "first_date": "2026-03-31",
       "first_price": 122.77999877929688,
-      "price": 190.50999450683594,
+      "price": 219.7100067138672,
       "rules": [
         "52w_high",
         "3y_high",
@@ -1972,6 +1976,18 @@
         "5y_high"
       ],
       "severity": 3
+    },
+    "DHI": {
+      "count": 1,
+      "date": "2026-12-17",
+      "direction": "down",
+      "first_date": "2026-12-17",
+      "first_price": 132.35000610351562,
+      "price": 132.35000610351562,
+      "rules": [
+        "52w_low"
+      ],
+      "severity": 1
     },
     "DHR": {
       "count": 2,
@@ -5043,18 +5059,16 @@
       "severity": 1
     },
     "PWR": {
-      "count": 2,
-      "date": "2026-04-30",
+      "count": 1,
+      "date": "2026-12-17",
       "direction": "up",
-      "first_date": "2026-04-09",
-      "first_price": 582.0599975585938,
-      "price": 727.77001953125,
+      "first_date": "2026-12-17",
+      "first_price": 652.510009765625,
+      "price": 652.510009765625,
       "rules": [
-        "52w_high",
-        "3y_high",
-        "5y_high"
+        "1y_above_50"
       ],
-      "severity": 3
+      "severity": 1
     },
     "PYPL": {
       "count": 1,
