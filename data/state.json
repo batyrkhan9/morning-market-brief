@@ -247,12 +247,16 @@
     "2026-12-18": {
       "at": "2026-12-19 08:55 UTC",
       "official": false
+    },
+    "2026-12-21": {
+      "at": "2026-12-22 02:32 UTC",
+      "official": false
     }
   },
   "languages": {
     "owner": "en"
   },
-  "latest_edition": "2026-12-18",
+  "latest_edition": "2026-12-21",
   "seeded": {
     "from": "2026-03-27",
     "on": "2026-09-23"
@@ -2735,12 +2739,12 @@
       "severity": 1
     },
     "FTNT": {
-      "count": 4,
-      "date": "2026-09-21",
+      "count": 5,
+      "date": "2026-12-21",
       "direction": "up",
       "first_date": "2026-05-07",
       "first_price": 107.97000122070312,
-      "price": 175.22999572753906,
+      "price": 195.1300048828125,
       "rules": [
         "52w_high",
         "3y_high",
@@ -5798,12 +5802,12 @@
       "severity": 3
     },
     "TRMB": {
-      "count": 3,
-      "date": "2026-09-21",
+      "count": 4,
+      "date": "2026-12-21",
       "direction": "down",
       "first_date": "2026-05-07",
       "first_price": 61.849998474121094,
-      "price": 57.75,
+      "price": 56.290000915527344,
       "rules": [
         "1y_below_30"
       ],
@@ -6286,12 +6290,12 @@
       "severity": 3
     },
     "WAT": {
-      "count": 3,
-      "date": "2026-09-17",
+      "count": 4,
+      "date": "2026-12-21",
       "direction": "up",
       "first_date": "2026-08-11",
       "first_price": 415.0,
-      "price": 429.7200012207031,
+      "price": 487.0,
       "rules": [
         "52w_high",
         "3y_high",
