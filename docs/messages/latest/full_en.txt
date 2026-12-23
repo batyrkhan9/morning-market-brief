@@ -1,23 +1,23 @@
-<b>Morning Market Brief</b> · Trading day 2026-12-21
+<b>Morning Market Brief</b> · Trading day 2026-12-22
 ⚠️ unofficial: Unofficial prices: the official close was not published in time, so today's prices come from the last intraday bar.
-<pre>S&P 500           7,349.16   +0.66%
-Nasdaq           25,017.28   +0.52%
-Dow              49,799.83   +0.45%
-Russell 2000      2,695.66   +0.32%
-Europe               83.54   +1.11%
-Japan                89.44   +0.91%
-China                46.76   +0.75%
-Emerging markets     57.54   +0.86%
-2-year                4.86    +5 bp
-10-year               5.02    +4 bp
-10y minus 2y          0.16    -1 bp
-High yield sprea      3.65    -6 bp
-VIX                  17.00   -2.24%
-Dollar index        106.26   -0.02%
-WTI oil              81.51   +0.32%
-Gold              3,633.00   -1.22%</pre>
-Breadth: 5 at 52 week lows, 8 at 52 week highs
-<b>Today</b>: 10 fast movers (CSGP +8.77%, HAS -6.50%) · 3 slow mover alerts (FTNT, WAT, TRMB) · 0 earnings filers, 19 8-K filings
-<b>Deep dive</b>: Charter Communications — Tuesday: how the company makes money (10-K Item 1)
+<pre>S&P 500           7,318.07   -0.42%
+Nasdaq           24,745.98   -1.08%
+Dow              49,781.23   -0.04%
+Russell 2000      2,676.87   -0.70%
+Europe               84.03   +0.59%
+Japan                89.45   +0.01%
+China                46.90   +0.30%
+Emerging markets     56.70   -1.46%
+2-year                4.85    -1 bp
+10-year               5.02    +0 bp
+10y minus 2y          0.17    +1 bp
+High yield sprea      3.57    -8 bp
+VIX                  17.35   +2.06%
+Dollar index        106.17   +0.01%
+WTI oil              84.03   +2.55%
+Gold              3,620.50   -0.42%</pre>
+Breadth: 2 at 52 week lows, 4 at 52 week highs
+<b>Today</b>: 10 fast movers (EXE +4.97%, CDNS -13.90%) · 0 slow mover alerts · 1 earnings filers, 14 8-K filings
+<b>Deep dive</b>: Charter Communications — Wednesday: the numbers, 10 fiscal years
 <b>Predictions</b>: 1 open, 0 scored
 <a href="https://batyrkhan9.github.io/morning-market-brief/en/">Open the brief</a>
