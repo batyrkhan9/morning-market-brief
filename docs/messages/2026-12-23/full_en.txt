@@ -1,0 +1,23 @@
+<b>Morning Market Brief</b> · Trading day 2026-12-23
+⚠️ unofficial: Unofficial prices: the official close was not published in time, so today's prices come from the last intraday bar.
+<pre>S&P 500           7,378.44   +0.82%
+Nasdaq           25,028.96   +1.14%
+Dow              50,106.46   +0.65%
+Russell 2000      2,688.78   +0.44%
+Europe               84.62   +0.71%
+Japan                89.79   +0.37%
+China                47.29   +0.83%
+Emerging markets     56.94   +0.44%
+2-year                4.86    +1 bp
+10-year               5.03    +1 bp
+10y minus 2y          0.17    +0 bp
+High yield sprea      3.58    +1 bp
+VIX                  15.68   -9.63%
+Dollar index        106.18   +0.06%
+WTI oil              81.33   -3.57%
+Gold              3,640.20   +0.91%</pre>
+Breadth: 0 at 52 week lows, 9 at 52 week highs
+<b>Today</b>: 10 fast movers (SMCI +5.47%, EBAY -2.78%) · 0 slow mover alerts · 1 earnings filers, 12 8-K filings
+<b>Deep dive</b>: Charter Communications — Thursday: competitors
+<b>Predictions</b>: 1 open, 0 scored
+<a href="https://batyrkhan9.github.io/morning-market-brief/en/">Open the brief</a>
