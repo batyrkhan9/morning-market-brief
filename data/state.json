@@ -259,12 +259,16 @@
     "2026-12-23": {
       "at": "2026-12-24 09:53 UTC",
       "official": true
+    },
+    "2026-12-24": {
+      "at": "2026-12-25 02:32 UTC",
+      "official": false
     }
   },
   "languages": {
     "owner": "en"
   },
-  "latest_edition": "2026-12-23",
+  "latest_edition": "2026-12-24",
   "seeded": {
     "from": "2026-03-27",
     "on": "2026-09-23"
@@ -3291,13 +3295,13 @@
     },
     "IDXX": {
       "count": 1,
-      "date": "2026-09-08",
-      "direction": "down",
-      "first_date": "2026-09-08",
-      "first_price": 520.2100219726562,
-      "price": 520.2100219726562,
+      "date": "2026-12-24",
+      "direction": "up",
+      "first_date": "2026-12-24",
+      "first_price": 732.1400146484375,
+      "price": 732.1400146484375,
       "rules": [
-        "52w_low"
+        "52w_high"
       ],
       "severity": 1
     },
@@ -5735,24 +5739,28 @@
     },
     "TKO": {
       "count": 1,
-      "date": "2026-10-01",
-      "direction": "down",
-      "first_date": "2026-10-01",
-      "first_price": 176.0399932861328,
-      "price": 176.0399932861328,
+      "date": "2026-12-24",
+      "direction": "up",
+      "first_date": "2026-12-24",
+      "first_price": 227.0500030517578,
+      "price": 227.0500030517578,
       "rules": [
-        "52w_low"
+        "52w_high",
+        "3y_high",
+        "5y_high"
       ],
-      "severity": 1
+      "severity": 3
     },
     "TMO": {
-      "count": 2,
-      "date": "2026-09-24",
+      "count": 3,
+      "date": "2026-12-24",
       "direction": "up",
       "first_date": "2026-09-15",
       "first_price": 641.3900146484375,
-      "price": 678.3900146484375,
+      "price": 728.27001953125,
       "rules": [
+        "52w_high",
+        "3y_high",
         "5y_high"
       ],
       "severity": 3

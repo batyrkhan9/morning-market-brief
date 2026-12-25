@@ -1,0 +1,11 @@
+{
+ "edition": "2026-12-24",
+ "built_at": "2026-12-25T02:32:36Z",
+ "unofficial": true,
+ "variants": [
+  "full_en",
+  "full_kk",
+  "full_ru"
+ ],
+ "heatmap": "en/heatmap.png?v=2026-12-24"
+}
