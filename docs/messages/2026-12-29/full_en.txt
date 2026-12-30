@@ -1,23 +1,22 @@
 <b>Morning Market Brief</b> · Trading day 2026-12-29
-⚠️ unofficial: Unofficial prices: the official close was not published in time, so today's prices come from the last intraday bar.
 <pre>S&P 500           7,393.40   -0.34%
 Nasdaq           24,936.33   -0.61%
 Dow              50,455.94   -0.05%
 Russell 2000      2,686.33   -0.22%
-Europe               84.74   -0.56%
-Japan                89.67   +0.19%
-China                46.64   -0.53%
+Europe               84.73   -0.57%
+Japan                89.66   +0.18%
+China                46.63   -0.55%
 Emerging markets     56.73   -0.07%
 2-year                4.85    +0 bp
 10-year               5.07    +3 bp
 10y minus 2y          0.22    +3 bp
 High yield sprea      3.52    -1 bp
 VIX                  15.55   +0.78%
-Dollar index        106.77   +0.35%
-WTI oil              78.27   -2.03%
-Gold              3,560.50   -1.18%</pre>
+Dollar index        106.81   +0.39%
+WTI oil              78.93   -1.20%
+Gold              3,564.20   -1.08%</pre>
 Breadth: 1 at 52 week lows, 16 at 52 week highs
-<b>Today</b>: 10 fast movers (MRNA +6.88%, MU -4.54%) · 1 slow mover alerts (OKTA) · 0 earnings filers, 8 8-K filings
+<b>Today</b>: 10 fast movers (MRNA +6.89%, MU -4.54%) · 0 slow mover alerts · 0 earnings filers, 8 8-K filings
 <b>Deep dive</b>: Expand Energy — Wednesday: the numbers, 10 fiscal years
 <b>Predictions</b>: 1 open, 0 scored
 <a href="https://batyrkhan9.github.io/morning-market-brief/en/">Open the brief</a>
