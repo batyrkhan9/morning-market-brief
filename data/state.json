@@ -267,12 +267,16 @@
     "2026-12-28": {
       "at": "2026-12-29 02:32 UTC",
       "official": false
+    },
+    "2026-12-29": {
+      "at": "2026-12-30 02:31 UTC",
+      "official": false
     }
   },
   "languages": {
     "owner": "en"
   },
-  "latest_edition": "2026-12-28",
+  "latest_edition": "2026-12-29",
   "seeded": {
     "from": "2026-03-27",
     "on": "2026-09-23"
@@ -4647,16 +4651,18 @@
       "severity": 1
     },
     "OKTA": {
-      "count": 1,
-      "date": "2026-11-09",
+      "count": 2,
+      "date": "2026-12-29",
       "direction": "up",
       "first_date": "2026-11-09",
       "first_price": 177.63999938964844,
-      "price": 177.63999938964844,
+      "price": 242.6199951171875,
       "rules": [
-        "1y_above_100"
+        "52w_high",
+        "3y_high",
+        "5y_high"
       ],
-      "severity": 2
+      "severity": 3
     },
     "OMC": {
       "count": 2,

@@ -1,11 +1,11 @@
 {
- "edition": "2026-12-28",
- "built_at": "2026-12-29T02:32:42Z",
+ "edition": "2026-12-29",
+ "built_at": "2026-12-30T02:31:50Z",
  "unofficial": true,
  "variants": [
   "full_en",
   "full_kk",
   "full_ru"
  ],
- "heatmap": "en/heatmap.png?v=2026-12-28"
+ "heatmap": "en/heatmap.png?v=2026-12-29"
 }
