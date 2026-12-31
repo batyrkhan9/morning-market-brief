@@ -271,12 +271,16 @@
     "2026-12-29": {
       "at": "2026-12-30 10:21 UTC",
       "official": true
+    },
+    "2026-12-30": {
+      "at": "2026-12-31 02:31 UTC",
+      "official": false
     }
   },
   "languages": {
     "owner": "en"
   },
-  "latest_edition": "2026-12-29",
+  "latest_edition": "2026-12-30",
   "seeded": {
     "from": "2026-03-27",
     "on": "2026-09-23"
@@ -3745,17 +3749,18 @@
       "severity": 1
     },
     "LEN": {
-      "count": 3,
-      "date": "2026-12-14",
+      "count": 4,
+      "date": "2026-12-30",
       "direction": "down",
       "first_date": "2026-03-27",
       "first_price": 90.25,
-      "price": 72.91000366210938,
+      "price": 60.63999938964844,
       "rules": [
         "52w_low",
-        "3y_low"
+        "3y_low",
+        "5y_low"
       ],
-      "severity": 2
+      "severity": 3
     },
     "LH": {
       "count": 2,
