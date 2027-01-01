@@ -8,6 +8,9 @@
   "by": "2026-12-31",
   "reason": "the turnaround is priced too low",
   "created": "2026-09-23T07:02:39.698Z",
-  "status": "open"
+  "status": "wrong",
+  "close": 32.44499969482422,
+  "close_date": "2026-12-31",
+  "scored_on": "2026-12-31"
  }
 ]

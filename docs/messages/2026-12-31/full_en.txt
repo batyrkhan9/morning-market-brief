@@ -1,0 +1,23 @@
+<b>Morning Market Brief</b> · Trading day 2026-12-31
+⚠️ unofficial: Unofficial prices: the official close was not published in time, so today's prices come from the last intraday bar.
+<pre>S&P 500           7,265.61   -0.90%
+Nasdaq           24,493.17   -0.96%
+Dow              49,520.78   -0.88%
+Russell 2000      2,621.44   -0.90%
+Europe               83.84   -0.50%
+Japan                89.46   -0.35%
+China                47.33   +0.97%
+Emerging markets     56.42   +0.09%
+2-year                4.83    -2 bp
+10-year               5.06    -1 bp
+10y minus 2y          0.23    +0 bp
+High yield sprea      3.56    +5 bp
+VIX                  17.69   +5.17%
+Dollar index        107.45   +0.42%
+WTI oil              80.64   +5.61%
+Gold              3,588.90   +1.56%</pre>
+Breadth: 6 at 52 week lows, 1 at 52 week highs
+<b>Today</b>: 10 fast movers (FCX +12.49%, NCLH -5.06%) · 0 slow mover alerts · 0 earnings filers, 7 8-K filings
+<b>Deep dive</b>: Expand Energy — Friday: latest earnings press release
+<b>Predictions</b>: 0 open, 1 scored, hit rate 0% (0/1)
+<a href="https://batyrkhan9.github.io/morning-market-brief/en/">Open the brief</a>
